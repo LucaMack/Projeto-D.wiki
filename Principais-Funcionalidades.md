@@ -1,0 +1,1 @@
+Aqui vai as principais funcionalidades do projeto
