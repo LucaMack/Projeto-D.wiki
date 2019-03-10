@@ -1,1 +1,1 @@
-Aqui vai o diagrama de caso de uso
+Aqui está o diagrama de caso de uso!
