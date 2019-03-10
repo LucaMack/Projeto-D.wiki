@@ -1,1 +1,1 @@
-Aqui vai o diagrama de caso de dominio
+Aqui está o diagrama de caso de domínio!
