@@ -1,14 +1,12 @@
 Aqui estão as principais funcionalidades do projeto!
 
-1.  Entregar Carro
-2.  Alinhar Direção
-3.  Limpar Bicos
-4.  Trocar Discos
-5.  Trocar Filtros
-6.  Trocar Óleo
-7.  Trocar Correias
-8.  Troca Lâmpadas
-9.  Trocar Amortecedores
-10. Trocar Pastilhas
-11. Trocar Velas
-12. Buscar Carro
+1.  Solicita Serviço
+2.  Solicita Cadastro
+3.  Cadastra cliente
+4.  Cadastra carro
+5.  Remove cliente
+6.  Remove carro
+7.  Conclui serviço
+8.  Registra pagamento
+9.  Realiza orçamento
+
