@@ -1,1 +1,6 @@
-[Trabalho](https://github.com/LucaMack/Projeto-D/blob/master/Especifica%C3%A7%C3%A3o%20caso%20de%20uso%20PROJETO.docx)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%201%20projeto.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%202%20projeto.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%203a%20projeto.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%203b%20projeto.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%204%20projeto.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%205%20projeto.png)
