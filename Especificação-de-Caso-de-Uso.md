@@ -1,6 +1,1 @@
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%201%20projeto.png)
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%202%20projeto.png)
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%203a%20projeto.png)
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%203b%20projeto.png)
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%204%20projeto.png)
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%205%20projeto.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/parte%20projeto%20P.png)
