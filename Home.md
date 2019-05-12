@@ -17,4 +17,6 @@ Nas paginas a seguir você verá:
 
 4.Especificação de caso de uso
 
+5. Um diagrama de sequência
+
 *Foi utilizado o tema de uma Oficina para veículos neste projeto*
