@@ -1,12 +1,11 @@
 Aqui estão as principais funcionalidades do projeto!
 
-1.  Solicita Serviço
-2.  Solicita Cadastro
-3.  Cadastra cliente
-4.  Cadastra carro
-5.  Remove cliente
-6.  Remove carro
-7.  Conclui serviço
-8.  Registra pagamento
-9.  Realiza orçamento
+1.  Solicitar Serviço
+2.  Fornecer orçamento
+3.  Aprovar orçamento
+4.  Recusar orçamento
+5.  Realizar serviço
+6.  Efetuar pagamento
+7.  Concluir serviço
+8.  Retirar Carro
 
