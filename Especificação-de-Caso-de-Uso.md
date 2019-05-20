@@ -1,1 +1,1 @@
-![](https://github.com/LucaMack/Projeto-D/blob/master/parte%20projeto%20P.png)
+![](https://github.com/LucaMack/Projeto-D/blob/master/Especifica%C3%A7%C3%A3o%20completa.png)
