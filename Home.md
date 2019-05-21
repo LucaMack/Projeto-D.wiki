@@ -20,3 +20,5 @@ Nas paginas a seguir você verá:
 5. Um diagrama de sequência
 
 *Foi utilizado o tema de uma Oficina para veículos neste projeto*
+
+*** Os arquivos mdj do StarUml se encontram no <CODE> do github ***
